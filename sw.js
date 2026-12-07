@@ -1,5 +1,5 @@
-// Canicola: il libro resta sul telefono e si apre anche senza internet
-const CACHE = "canicola-4e8d95dc35";
+// Una notte di luglio: il libro resta sul telefono e si apre anche senza internet
+const CACHE = "notteluglio-30b8020129";
 const FILE = ["./", "index.html", "manifest.webmanifest", "icona-192.png", "icona-512.png", "icona-maskable-512.png", "apple-touch-icon.png"];
 // installazione: i file si prendono dalla rete, mai dalla memoria del browser (se no una versione nuova
 // poteva mettersi in cassaforte la pagina vecchia)
